@@ -1,0 +1,2 @@
+# .github
+GlideinWMS Organization description
